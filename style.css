@@ -1,0 +1,29 @@
+body {
+    background: #111;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.countdown div {
+    background: #222;
+    padding: 20px;
+    width: 100px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: orange;
+    font-size: 35px;
+}
+
+p {
+    color: #aaa;
+}
